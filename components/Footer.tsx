@@ -11,7 +11,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="border-t border-slate-200/80 bg-white/60 py-12 backdrop-blur dark:border-white/10 dark:bg-[#060911]">
+    <footer className="border-t border-slate-200/80 bg-slate-50/80 py-12 backdrop-blur dark:border-white/10 dark:bg-[#060911]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           {/* Identity */}

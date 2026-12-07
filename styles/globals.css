@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --bg-primary: #f8fafc;
+    --bg-primary: #ffffff;
     --bg-surface: #ffffff;
     --text-primary: #0f172a;
     --text-muted: #475569;
@@ -41,7 +41,7 @@
 
 @layer utilities {
   .glass-card {
-    @apply rounded-2xl border border-slate-200/80 bg-white/80 backdrop-blur-xl shadow-sm transition-all duration-300 dark:border-white/10 dark:bg-[#0E1322]/75 dark:shadow-none;
+    @apply rounded-2xl border border-slate-200/90 bg-white/90 backdrop-blur-xl shadow-sm shadow-slate-200/60 transition-all duration-300 dark:border-white/10 dark:bg-[#0E1322]/75 dark:shadow-none;
   }
 
   .glass-card-hover {
@@ -49,12 +49,12 @@
   }
 
   .text-gradient {
-    @apply bg-gradient-to-r from-violet-500 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-violet-600 via-fuchsia-600 to-cyan-600 bg-clip-text text-transparent dark:from-violet-500 dark:via-fuchsia-400 dark:to-cyan-400;
   }
 
   .bg-grid-pattern {
-    background-image: linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-image: linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
     background-size: 44px 44px;
   }
 }

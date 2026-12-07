@@ -3,7 +3,7 @@ import { ArrowLeft } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#F8FAFC] px-4 text-center dark:bg-[#080B14]">
+    <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white px-4 text-center dark:bg-[#080B14]">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute h-80 w-80 rounded-full bg-violet-600/20 blur-[120px]"

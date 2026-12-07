@@ -20,13 +20,13 @@ export function Hero() {
         aria-hidden="true"
         animate={{ opacity: [0.35, 0.55, 0.35], scale: [1, 1.07, 1] }}
         transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
-        className="pointer-events-none absolute -left-32 -top-24 -z-10 h-96 w-96 rounded-full bg-violet-600/25 blur-[120px]"
+        className="pointer-events-none absolute -left-32 -top-24 -z-10 h-96 w-96 rounded-full bg-violet-500/15 blur-[120px] dark:bg-violet-600/25"
       />
       <motion.div
         aria-hidden="true"
         animate={{ opacity: [0.25, 0.45, 0.25], scale: [1.05, 1, 1.05] }}
         transition={{ duration: 11, repeat: Infinity, ease: "easeInOut" }}
-        className="pointer-events-none absolute -right-24 top-16 -z-10 h-96 w-96 rounded-full bg-cyan-500/20 blur-[120px]"
+        className="pointer-events-none absolute -right-24 top-16 -z-10 h-96 w-96 rounded-full bg-cyan-400/15 blur-[120px] dark:bg-cyan-500/20"
       />
 
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
