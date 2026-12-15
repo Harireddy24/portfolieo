@@ -237,8 +237,8 @@ export const PROJECTS: ProjectItem[] = [
       "Implemented accessible contact form validation with a Vercel-ready API route.",
     ],
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    githubUrl: null,
-    liveUrl: "/",
+    githubUrl: "https://github.com/Harireddy24/portfolieo",
+    liveUrl: "https://portfolieo-nu.vercel.app/",
   },
   {
     id: "waste-to-energy-academic",
