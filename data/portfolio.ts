@@ -52,22 +52,22 @@ export const PROFILE = {
   fullName: "Hari Narayana Reddy Machupalli",
   displayName: "Hari Narayana Reddy",
   shortBrand: "HNR",
-  roleLine: "Aspiring Full-Stack Developer | Python Developer | Data Science Enthusiast",
+  roleLine: "Aspiring Data Science & Data Analytics Professional | Python | SQL | AI/ML",
   heroTagline:
     "Build meaningful digital experiences through code, creativity, and problem-solving.",
   careerObjective:
-    "Aspiring Data Science and Data Analytics fresher with a B.Tech in Mechanical Engineering and foundational knowledge of Python, SQL, MySQL, Excel, and AI/ML concepts. Interested in applying analytical thinking and data analysis skills to solve practical business problems.",
+    "Aspiring Data Science and Data Analytics professional with a B.Tech in Mechanical Engineering and foundational skills in Python, SQL, MySQL, Excel, Power BI, and AI/ML. Interested in an entry-level opportunity to apply analytical thinking, programming, and problem-solving skills to real-world business problems.",
   aboutParagraphs: [
     "I am an enthusiastic technology learner with a Mechanical Engineering background (B.Tech, 2022–2026 at Rajeev Gandhi Memorial College of Engineering and Technology), currently developing my skills in Python, SQL, Data Science, and Full-Stack Development.",
     "My engineering training and industrial internships shaped a structured approach to root-cause analysis, process discipline, and practical design. Today, I channel that same mindset into cleaning datasets, uncovering business insights with Pandas and Matplotlib, modeling relational data in MySQL, and building clean web interfaces.",
     "I enjoy solving problems, learning new technologies, and building practical projects that bridge analytical rigor with usable software.",
   ],
-  location: "Kadapa, Andhra Pradesh, India",
+  location: "Hyderabad, Telangana, India",
   email: "harireddu2003@gmail.com",
   phone: "+91 8247236312",
   linkedinUrl: "https://www.linkedin.com/in/hari-narayana-reddy-790740280",
   /** Replace with your actual GitHub profile URL once published */
-  githubUrl: null as string | null,
+  githubUrl: "https://github.com/Harireddy24" as string | null,
   resumePdfPath: "/Hari_Narayana_Reddy_Resume.pdf",
   softSkills: [
     "Problem-Solving",
@@ -192,6 +192,23 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: null,
   },
   {
+    id: "zetesis-ai-personal-assistant",
+    title: "ZETESIS – AI Personal Assistant",
+    category: "Backend & SQL",
+    featured: true,
+    summary:
+      "An AI-powered personal assistant in active development, designed to process user queries and provide intelligent responses through a locally developed backend.",
+    highlights: [
+      "Setting up and testing a local backend environment using FastAPI.",
+      "Exploring AI API integration, voice recognition, and text-to-speech capabilities.",
+      "Working on information retrieval and exploring Tavily API integration for web search.",
+      "Planning a multi-agent architecture to route tasks to specialized AI agents.",
+    ],
+    technologies: ["Python", "AI APIs", "FastAPI", "Tavily API"],
+    githubUrl: null,
+    liveUrl: null,
+  },
+  {
     id: "employee-management-system",
     title: "Employee Management System",
     category: "Backend & SQL",
@@ -248,7 +265,7 @@ export const EDUCATION: ExperienceItem[] = [
     location: "Nandyal, Andhra Pradesh",
     period: "2022 – 2026",
     type: "Education",
-    score: "CGPA: 7.0 / 10",
+    score: "CGPA: 7.20 / 10",
     highlights: [
       "Developed strong analytical problem-solving, engineering fundamentals, and structured project execution.",
       "Completed academic research on Generation of Electricity from Waste Materials.",
